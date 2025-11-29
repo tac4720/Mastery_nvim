@@ -1,0 +1,27 @@
+# Neovim
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# API keys and secrets
+.env
+*.key
+secrets/
+
+# Logs
+*.log
+
+# Test files
+test/
+tests/
+
+# Build artifacts
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
